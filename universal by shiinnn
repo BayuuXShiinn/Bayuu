@@ -1,0 +1,68 @@
+-- // Protected by Monsy Obfuscator
+local rh5pMAFU6pmiC=bit32.bxor(0xAB,0xCD)
+local mCx6dPvU=bit32.bxor(0xAB,0xCD)
+local y8tKaDjy=bit32.bxor(0xAB,0xCD)
+do end
+local FFFhH0kPaQo={"4653105ae0ca8fd73499482e05d2b37567e40d4de4b1fc7c0c6bca3d3c681e22fe7107c97cdecbc57cf6f8a98e4defdc15de01e8d0d77a8bb80f9ceaf7909233699ed0e28deab12c30cafce31a9c1a0bba7","f18f8e25d6bb4a234db7c62893bc5667c50de6d2dcadf2c7b13f3e3756c213e5a268dce1a373f4ad66600cd2c74b1008b6383729193de0d585f5f318212b65c7319acc0020762bbfd5f3fb957d99025c18d","02733946da1598e37b302e43e09bfa56e0ae27a3d9bb520f1cb9a35de10524a188c14fa5c6de07b5465cdc113716d9ae2eefc331e2ebe499bbf22c03901d85f9bca3b13fb8f18d4b09912817374403ae60d","7a0ec09e3709236bd8f8bdf19c6aa01eecb237ace3ce51d6d9c7e5b4a07493c828c6b9a78429c26dc330d391fbd2389e5ce4276b62b5948a37c4dc3c47919e4d75f9d0c50e41ae140334797672796a69b85","3ef3b7e7933672d0e1f289dce5b8c1370457a5855dcd300ec2397958738da8de58d2098de5976dbe3a8b4a329ac98d323b19ef7dd6ef6b3ac8d4bc8fcff4b112ebd36c598970dcb01f40e3b3bf9cafc29d5","2dcc67879c517ef4fac9a79fdaee514cff9075c05a1afb69bfd50dc73ac9acccfbbcef4efdc6fddcefe561114bf02527aad5b4ef21fe2b33a1003d743799555085fb370b522de260ee811ed13c6a7f17cd2","4dda89e8ec3a8deff62a5f3543e93c649c9e3357d5b2a30ae3983e637393947cb37c4af53363767fd6937382e6583ec1e765d02e3ac4dfff199268019b14543294b3ae9f2d798b3cd13beef9a8b8a41d06d","792b8219f9a24e580a8ff7ecf912df45da301cc8ffb2f3589cf399192ced33d6da7fe62e7bbe67de6866a6cf38ad8be2ca42bdfa7c54091b389ecf1689b8ab163cb15f409dfd99f014d54ce3c5b8","d99a2d68a0bb03fa5f88978be73509df92f4c937be512c8ddc436bee8d1917a90198186a8220ac2ee73bf80adc35156d3b25dcdcde3b7b475ce6545fc3910cabe0038f0349a9ba8ed52a60ed5dc8c0027c2"}
+local FR1bP2ivw7xc={2,4,3,5,7,8,6,9,1}
+local xBYDq5khGkDqCy={"6bc2cec19b94e7e8686f7464fc76a732375d2af39edfa0cc62ed658242da2045083654cdaab074227016d79e1190a187fe9d12fb87423b44fb0bdf1c509c2812451c06aa2675146e729a4c8f43bca210dfa","64912e1882f05003d0e63b02ce6ee97af2ef26c8c7703b2c2366a786c2b9e4e62c9cce60ccd7c0fd206204d7391353efd414be5874b35086e518273b1b6dfc4ea04f65fafb5c56e0f418232dc1addeb013d","631676fab650b088aec9ab980cc250259d5fae0289843c2917ae8bc6ad121228835d54af82d0c06e031d524b4ab5c2a0eda5811eb4c99fa2ec32a07c51d9c27d7d56eeab2c4ecb39a5a68514a163f89853c","17416e46f505dfdf836267a15c268f0dcd47625ff218cf24ccab6258b0ce649616d35e24bc2150f7096e69c35c6bf3bf58f00cd5ffa594dc41807de93c53f1818308b31311c376479447e6c9fdb1fb8e200","9b10d9ce81c329f1787126e60d100c7d8f9bff5fdad24cc3204a9ceca30c6fc644311670ccde5986236c987aa20241b4e8ef9e19efab09005581bfdb0d19880fdf81ea832a95d5dbd57b01b6514afb47931","ff77cd9780229fc104e1202f7ad785100d58f4879a979fda34de07a22bac08f7158cc964d9d476e53a61403bd0a608b1f78655ed80ea5459c4d2eb925e260aa54cbe11fb9599cc59e2f44675b8bff9124a2","ad08fd680bf5c24d20920bb4abc6b0af63d3a6cc9ef1415d4444ad54e1383b5eb24b35bac8d418a2cfd30d036a96d2deb1f9eb6a8968130124c0d8e602da772c322b5faa2ee1189e51ca1fff18d3","32847df604d9649d644234b659ff4ffc4e5590a80460a8ab8add8f79c580a484dd34251f329849a1488cefeb40037186e6997d991e228c0ff08c2827c60fb686627968b7d1eb548f8e8a680d65cb1e359da","8b3ac8c2b42deaac4be06a1e3a158726e16c6652054c12b148759a4d7a99c54136bb60c1311eedb9e171d36ac4ee38959c78a20b79e14db949a17d75fadc74b7f9e231fb9ffe6f92162e4ec49c93c6e576c"}
+local imvhn7Vlt={6,1,2,4,3,7,9,8,5}
+local LEVB8KA5={}
+for MOvcQjpTzyW=1,#FR1bP2ivw7xc do LEVB8KA5[FR1bP2ivw7xc[MOvcQjpTzyW]]=FFFhH0kPaQo[MOvcQjpTzyW] end
+LEVB8KA5=table.concat(LEVB8KA5)
+local llaqb1IPz4L={}
+for MOvcQjpTzyW=1,#imvhn7Vlt do llaqb1IPz4L[imvhn7Vlt[MOvcQjpTzyW]]=xBYDq5khGkDqCy[MOvcQjpTzyW] end
+llaqb1IPz4L=table.concat(llaqb1IPz4L)
+local wXUapk7EOF62={}
+for MOvcQjpTzyW=1,#LEVB8KA5,2 do
+  wXUapk7EOF62[#wXUapk7EOF62+1]=tonumber(string.sub(LEVB8KA5,MOvcQjpTzyW,MOvcQjpTzyW+1),16)
+end
+local kWw1We1ZyYac8={251,70,109,79,49,120,96,18,222,51,2,62,127,51,174,201,96,250,69,251,126,164,181,239}
+for MOvcQjpTzyW=1,#wXUapk7EOF62 do
+  wXUapk7EOF62[MOvcQjpTzyW]=bit32.bxor(wXUapk7EOF62[MOvcQjpTzyW],kWw1We1ZyYac8[(MOvcQjpTzyW-1)%#kWw1We1ZyYac8+1])
+end
+local xaz8lqeNu={}
+for MOvcQjpTzyW=1,#llaqb1IPz4L,2 do
+  xaz8lqeNu[#xaz8lqeNu+1]=tonumber(string.sub(llaqb1IPz4L,MOvcQjpTzyW,MOvcQjpTzyW+1),16)
+end
+local t8Yi2DSxqhij={11,129,179,181,54,97,23,193,232,145,54,170,54,137,231,216,67,111,206,74,200,116,233,109}
+for MOvcQjpTzyW=1,#xaz8lqeNu do
+  xaz8lqeNu[MOvcQjpTzyW]=bit32.bxor(xaz8lqeNu[MOvcQjpTzyW],t8Yi2DSxqhij[(MOvcQjpTzyW-1)%#t8Yi2DSxqhij+1])
+end
+local js274e7io0Mlt={}
+for MOvcQjpTzyW=1,math.max(#wXUapk7EOF62,#xaz8lqeNu) do
+  if wXUapk7EOF62[MOvcQjpTzyW] then js274e7io0Mlt[#js274e7io0Mlt+1]=wXUapk7EOF62[MOvcQjpTzyW] end
+  if xaz8lqeNu[MOvcQjpTzyW] then js274e7io0Mlt[#js274e7io0Mlt+1]=xaz8lqeNu[MOvcQjpTzyW] end
+end
+local Mip4CsZ5EGmeQ={}
+local N6AvnYL1ttAtsM=932330673
+for MOvcQjpTzyW=#js274e7io0Mlt-1,1,-1 do
+  N6AvnYL1ttAtsM=(N6AvnYL1ttAtsM*1664525+1013904223)%4294967296
+  local JL_MHJ7HWo=N6AvnYL1ttAtsM%(MOvcQjpTzyW+1)+1
+  Mip4CsZ5EGmeQ[#Mip4CsZ5EGmeQ+1]={MOvcQjpTzyW+1,JL_MHJ7HWo}
+end
+for MOvcQjpTzyW=#Mip4CsZ5EGmeQ,1,-1 do
+  local C61uzfEXRU2fAF=Mip4CsZ5EGmeQ[MOvcQjpTzyW]
+  local QHB0NMDO5Mob=js274e7io0Mlt[C61uzfEXRU2fAF[1]]
+  js274e7io0Mlt[C61uzfEXRU2fAF[1]]=js274e7io0Mlt[C61uzfEXRU2fAF[2]]
+  js274e7io0Mlt[C61uzfEXRU2fAF[2]]=QHB0NMDO5Mob
+end
+local DUwoAA6c08Og={213,229,126,192,206,188,244,161,75,51,224,29,187,105,238,187,212,199,199,90,57,215,147,211}
+for MOvcQjpTzyW=1,#js274e7io0Mlt do
+  js274e7io0Mlt[MOvcQjpTzyW]=bit32.bxor(js274e7io0Mlt[MOvcQjpTzyW],DUwoAA6c08Og[(MOvcQjpTzyW-1)%#DUwoAA6c08Og+1])
+end
+local ZGpLeqFg=string.len("")
+local hjt3gMpDvAgr1=0
+do end
+local VhiX8txw3u={94,52,63,167,203,13,38,33,131,177,130,124,111,197,236,87,215,101,157,231,2,208,190,94}
+local cddO3j4Xro={}
+for MOvcQjpTzyW=1,#js274e7io0Mlt do
+  cddO3j4Xro[MOvcQjpTzyW]=string.char(bit32.bxor(js274e7io0Mlt[MOvcQjpTzyW],VhiX8txw3u[(MOvcQjpTzyW-1)%#VhiX8txw3u+1]))
+end
+local FRRlENUaZhqWV6=table.concat(cddO3j4Xro)
+local WbOd5yL8vg,OlGeyunS=loadstring(FRRlENUaZhqWV6)
+if WbOd5yL8vg then
+  WbOd5yL8vg()
+else
+  error(" x01337 | // @ Monsy | Public Enemy : "..tostring(OlGeyunS))
+end
